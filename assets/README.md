@@ -1,0 +1,1 @@
+Add final artwork as mask.webp and gun.webp. The homepage displays vector placeholders until these files are available.
